@@ -1,0 +1,8 @@
+stages:
+  build_barchart:
+    cmd: python generate_chart.py
+    deps:
+      - data/retail_sales.csv
+      - generate_chart.py
+    outs:
+      - total_amount_barchart.png
